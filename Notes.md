@@ -1,1 +1,1 @@
-Collection Title for Shared Shelf:  St. Lawrence University Van de Water Family Postcard Collection
+**_Collection Title for Shared Shelf:_**  St. Lawrence University Van de Water Family Postcard Collection
